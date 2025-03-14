@@ -1,1 +1,1 @@
-Welcome to the com.eu4ng.manager.singleton wiki!
+싱글톤 클래스 관리를 위한 유니티 패키지입니다.
