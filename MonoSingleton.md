@@ -1,4 +1,4 @@
-## MonoSingleton<T>
+## MonoSingleton
 
 MonoBehaviour를 상속받은 제네릭 싱글톤 클래스입니다.
 
