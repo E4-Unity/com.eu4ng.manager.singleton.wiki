@@ -13,7 +13,6 @@
 ### 프로퍼티
 
 - Instance
-- IsInitialized
 
 ### 재정의 메서드
 
