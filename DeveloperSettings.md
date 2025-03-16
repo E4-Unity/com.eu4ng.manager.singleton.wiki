@@ -8,7 +8,3 @@
 ### 프로퍼티
 
 - Instance
-
-### 클래스 다이어그램
-
-![DeveloperSettings drawio](https://github.com/user-attachments/assets/d711a750-b02f-40bc-ac31-fc9b77b39c18)
