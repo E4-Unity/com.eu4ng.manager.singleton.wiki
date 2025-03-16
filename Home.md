@@ -23,3 +23,9 @@ https://github.com/E4-Unity/com.eu4ng.manager.singleton.git?path=/package#v0.2.0
 - Resources/DeveloperSettings/SingletonManagerSettings.asset
 
 ![image](https://github.com/user-attachments/assets/828af6f7-a2ec-435f-ab85-3b0abc1f4f75)
+
+## 로그
+
+- ProjectSettings > Player > Script Compilation > Scripting Define Symbols: LOG_SINGLETONMANAGER
+
+![image](https://github.com/user-attachments/assets/33de980b-b1b8-43b6-976f-3165dac9cfa9)
