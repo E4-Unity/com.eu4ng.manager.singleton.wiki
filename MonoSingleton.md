@@ -11,7 +11,3 @@
 ### 재정의 메서드
 
 - OnInitialize
-
-### 클래스 다이어그램
-
-![MonoSingleton drawio](https://github.com/user-attachments/assets/ebaa752c-a9dc-4896-9687-67d43fd75e04)
