@@ -24,7 +24,7 @@ https://github.com/E4-Unity/com.eu4ng.manager.singleton.git?path=/package#v0.2.0
 
 ![image](https://github.com/user-attachments/assets/828af6f7-a2ec-435f-ab85-3b0abc1f4f75)
 
-## 로그
+## 로그 활성화 방법
 
 - ProjectSettings > Player > Script Compilation > Scripting Define Symbols: LOG_SINGLETONMANAGER
 
